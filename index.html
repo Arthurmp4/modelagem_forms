@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Formulário com vários tipos de campos</title>
+  <style>
+    form {
+      width: 350px;
+      margin: 30px auto;
+      font-family: Arial, sans-serif;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, select {
+      width: 100%;
+      padding: 7px;
+      margin-top: 5px;
+      box-sizing: border-box;
+      border: 1px solid #aaa;
+      border-radius: 4px;
+    }
+    .inline {
+      display: inline-block;
+      width: auto;
+      margin-right: 10px;
+      font-weight: normal;
+    }
+    .buttons {
+      margin-top: 20px;
+    }
+    button, input[type="submit"] {
+      padding: 10px 15px;
+      margin-right: 10px;
+      border: none;
+      border-radius: 4px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    input[type="submit"] {
+      background-color: #28a745;
+      color: white;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+    }
+    button:hover, input[type="submit"]:hover {
+      opacity: 0.9;
+    }
+    body{
+      border: 2px solid rgb(26, 23, 23);
+      background-color: #179240;
+    }
+  </style>
+</head>
+<body>
+
+  <form>
+    <!-- Text -->
+    <label for="text">Texto:</label>
+    <input type="text" id="text" name="text" placeholder="Digite um texto" />
+
+    <!-- Number -->
+    <label for="number">Número:</label>
+    <input type="number" id="number" name="number" min="0" max="100" />
+
+    <!-- Date -->
+    <label for="date">Data:</label>
+    <input type="date" id="date" name="date" />
+
+    <!-- Datetime-local -->
+    <label for="datetime">Data e Hora:</label>
+    <input type="datetime-local" id="datetime" name="datetime" />
+
+    <!-- Email -->
+    <label for="email">E-mail:</label>
+    <input type="email" id="email" name="email" placeholder="exemplo@email.com" />
+
+    <!-- Hidden -->
+    <input type="hidden" name="hiddenField" value="valorEscondido" />
+
+    <!-- Password -->
+    <label for="password">Senha:</label>
+    <input type="password" id="password" name="password" />
+
+    <!-- Tel -->
+    <label for="tel">Telefone:</label>
+    <input type="tel" id="tel" name="tel" placeholder="(xx) xxxx-xxxx" pattern="[0-9\s\-()+]+" />
+
+    <!-- Checkbox -->
+    <label>Interesses:</label>
+    <label class="inline"><input type="checkbox" name="interesse" value="esporte" /> Esporte</label>
+    <label class="inline"><input type="checkbox" name="interesse" value="musica" /> Música</label>
+    <label class="inline"><input type="checkbox" name="interesse" value="leitura" /> Leitura</label>
+
+    <!-- Radio buttons -->
+    <label>Sexo:</label>
+    <label class="inline"><input type="radio" name="sexo" value="masculino" /> Masculino</label>
+    <label class="inline"><input type="radio" name="sexo" value="feminino" /> Feminino</label>
+    <label class="inline"><input type="radio" name="sexo" value="outro" /> Outro</label>
+
+    <!-- Color -->
+    <label for="cor">Cor favorita:</label>
+    <input type="color" id="cor" name="cor" value="#0000ff" />
+
+    <!-- Botões -->
+    <div class="buttons">
+      <input type="submit" value="Enviar" />
+      
+    </div>
+  </form>
+
+</body>
+</html>
